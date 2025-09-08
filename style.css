@@ -1,0 +1,58 @@
+body {
+  margin: 0;
+  font-family: 'Nunito';
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: black;
+  background-color: bisque;
+  background-image: url();
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.container {
+  max-width: 400px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.input-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+label {
+  font-family: 'Nunito';
+  font-weight: 500;
+}
+
+input {
+  padding: 10px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+#submit {
+  background-color: #df2c27;
+  color: white;
+  padding: 15px;
+  width: 270px;
+  font-size: 16px;
+  border-radius: 30px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+#arrivalInfo {
+  margin-top: 20px;
+  font-size: 16px;
+}
